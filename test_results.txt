@@ -1,0 +1,7 @@
+test_end_to_end (test_network.NetworkTest.test_end_to_end) ... Five RSA key pairs and trusted public registry ready.
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 6.670s
+
+OK
